@@ -1,0 +1,21 @@
+# Welcome to the **bmi -a** wiki! 
+
+<img src='https://i.imgur.com/ZxjAtnE.jpg' width='500'>
+
+For (cursory) instructions on how to run every single BMI calculator we have to offer, you've reached your destination.
+
+## Python3- [bmi.py](https://github.com/shleen/bmi-a/blob/master/bmi.py)
+0. Install [python3](https://www.python.org/downloads/) if you don't already have it installed.
+1. Verify that python3 is installed by running `python3 --version` in your terminal.
+2. `cd` to the directory containing `bmi.py`.
+3. Execute the script with `python3 bmi.py`.
+
+
+## Fortran 90- [bmi.f90](https://github.com/shleen/bmi-a/blob/master/bmi.f90)
+0. Install the gfortran compiler.
+  - For macOS users, install [homebrew](https://brew.sh) then run `brew install gcc`.
+  - For Windows users, download the appropriate binary package from the GCC Wiki [here](https://gcc.gnu.org/wiki/GFortranBinaries#Windows).
+1. Verify that the compiler has been successfully installed by running `gfortran --version` in your terminal.
+2. `cd` to the directory containing `bmi.f90`.
+3. Compile the script with `gfortran -o bmi bmi.f90`.
+4. Execute the script with `./bmi`
