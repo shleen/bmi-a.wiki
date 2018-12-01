@@ -39,5 +39,10 @@ For (cursory) instructions on how to run every single BMI calculator we have to 
 2. Compile the script with `kotlinc bmi.kt -include-runtime -d bmi.jar`.
 3. Execute the script with `java -jar bmi.jar`.
 
+
+## C#- [bmi.cs](https://github.com/shleen/bmi-a/blob/master/bmi.cs)
+0. 
+
+
 ## Java- [bmi.java](https://github.com/shleen/bmi-a/blob/master/bmi.java)
 0. Still in development! Contributions are welcome 🥳
