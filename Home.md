@@ -27,8 +27,17 @@ For (cursory) instructions on how to run every single BMI calculator we have to 
     - For Windows users, use [RubyInstaller](https://rubyinstaller.org/downloads/) to install Ruby on your machine.
 1. Verify that you have successfully installed Ruby by running `ruby -v` in your terminal.
 2. `cd` to the directory containing `bmi.rb`.
-3. Execute the script with `ruby bmi.rb`
+3. Execute the script with `ruby bmi.rb`.
 
+
+## Kotlin- [bmi.kt](https://github.com/shleen/bmi-a/blob/master/bmi.kt)
+0. Install Kotlin.
+    - For macOS users, install [homebrew](https://brew.sh) then run `brew install kotlin`.
+    - For Windows users, install [chocolatey](https://chocolatey.org) then run `choco install kotlinc`.
+1. Verify that you've successfully installed Kotlin by running `kotlin -version` in your terminal.
+2. `cd` to the directory containing `bmi.kt`.
+2. Compile the script with `kotlinc bmi.kt -include-runtime -d bmi.jar`.
+3. Execute the script with `java -jar bmi.jar`.
 
 ## Java- [bmi.java](https://github.com/shleen/bmi-a/blob/master/bmi.java)
 0. Still in development! Contributions are welcome 🥳
