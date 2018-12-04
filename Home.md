@@ -44,5 +44,11 @@ For (cursory) instructions on how to run every single BMI calculator we have to 
 0. 
 
 
+## Gamemaker Minigame- [bmi.zip](https://github.com/shleen/bmi-a/blob/master/bmi.zip)
+0. Unzip the downloaded zipped folder.
+1. Execute `bmi.exe`.
+2. |┐∵|┘
+
+
 ## Java- [bmi.java](https://github.com/shleen/bmi-a/blob/master/bmi.java)
 0. Still in development! Contributions are welcome 🥳
