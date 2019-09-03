@@ -49,6 +49,12 @@ For (cursory) instructions on how to run every single BMI calculator we have to 
 1. Execute `bmi.exe`.
 2. |┐∵|┘
 
+## R- [bmi.r](https://github.com/shleen/bmi-a/blob/master/bmi.r)
+0. Install R. 
+    - For Windows users, install R from [CRAN](https://cran.r-project.org/bin/windows/base/).
+    - For macOS users, install [homebrew](https://brew.sh) then run `brew install r`.
+    - For Debian, Ubuntu, & related Linux distro users, install R by running `apt-get r-base`.
+1. Execute the script with `Rscript bmi.r`.
 
 ## Java- [bmi.java](https://github.com/shleen/bmi-a/blob/master/bmi.java)
 0. Still in development! Contributions are welcome 🥳
